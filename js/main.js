@@ -368,7 +368,10 @@ const fetchProjects = async () => {
             );
         }
 
-        state.projects = repositories;
+        // 포크한 저장소를 제외하고 직접 생성한 프로젝트만 선별
+        state.projects = repositories.filter(
+            (repository) => !repository.fork
+        );
 
         state.projectStatus =
             state.projects.length > 0
