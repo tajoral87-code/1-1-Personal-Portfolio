@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="도유의 AI 학습과 개발 프로젝트를 소개하는 포트폴리오입니다.">
+    <title>DOYU | AI Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header: 네비게이션 -->
+    <header id="header">
+        <nav class="navbar container" aria-label="주 메뉴">
+            <a href="#hero" class="logo">DOYU.</a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button type="button" id="theme-toggle"
+                        aria-label="다크 모드 전환"
+                        aria-pressed="false">
+                    🌙
+                </button>
+
+                <button type="button" id="menu-toggle"
+                        aria-label="메뉴 열기"
+                        aria-controls="nav-menu"
+                        aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero: 첫인사 -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <p class="hero-subtitle">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>안녕하세요! 도유입니다.</h1>
+
+                <h2>AI Learner &amp; Service Builder</h2>
+
+                <p>
+                    AI를 배우고 활용하며,
+                    새로운 가능성을 현실로 만들어 갑니다.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About: 자기소개 -->
+        <section id="about" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+
+                <div class="about-content">
+                    <div class="profile-image">
+                        <img src="images/profile.svg"
+                             alt="도유의 임시 프로필 이미지">
+                    </div>
+
+                    <div class="about-text">
+                        <h3>새로운 도전을 시작합니다.</h3>
+
+                        <p>
+                            저는 코디세이 AI 올인원 과정에서
+                            인공지능과 소프트웨어 개발을 공부하고 있습니다.
+                        </p>
+
+                        <p>
+                            AI를 활용하여 실생활의 문제를 해결하고,
+                            누구나 편리하게 사용할 수 있는
+                            서비스를 개발하는 것이 목표입니다.
+                        </p>
+
+                        <p>
+                            주요 관심 분야는 AI 서비스 개발,
+                            투자 분석 시스템, 영어 학습 서비스입니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills: 기술 스택 -->
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+
+                <p class="section-description">
+                    현재 학습하고 활용하는 기술입니다.
+                </p>
+
+                <ul class="skills-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Docker</li>
+                    <li>AI Tools</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects: GitHub API 연동 -->
+        <section id="projects" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+
+                <p class="section-description">
+                    GitHub에서 진행 중인 개발 프로젝트입니다.
+                </p>
+
+                <div id="project-status"
+                     role="status"
+                     aria-live="polite">
+                    프로젝트 연동 준비 중...
+                </div>
+
+                <div id="project-list" class="project-grid">
+                    <article class="project-card">
+                        <h3>Personal Portfolio</h3>
+                        <p>HTML, CSS, JavaScript를 활용한 웹사이트</p>
+                        <span>Web Development</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact: 문의 폼 -->
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+
+                <p class="section-description">
+                    함께 이야기하고 싶은 내용이 있다면
+                    메시지를 남겨주세요.
+                </p>
+
+                <form id="contact-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="name">이름</label>
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="이름을 입력하세요"
+                               aria-describedby="name-error"
+                               required>
+                        <small class="error-message"
+                               id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">이메일</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="이메일을 입력하세요"
+                               aria-describedby="email-error"
+                               required>
+                        <small class="error-message"
+                               id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">메시지</label>
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  placeholder="메시지를 입력하세요"
+                                  aria-describedby="message-error"
+                                  required></textarea>
+                        <small class="error-message"
+                               id="message-error"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+
+                    <p id="form-status"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer: 저작권 및 소셜 링크 -->
+    <footer id="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 DOYU. All rights reserved.</p>
+
+            <div class="social-links">
+                <a href="https://github.com/tajoral87-code"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 맨 위로 이동 버튼 -->
+    <button type="button" id="scroll-top"
+            aria-label="페이지 맨 위로 이동">
+        ↑
+    </button>
+
+</body>
+</html>
