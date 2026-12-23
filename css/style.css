@@ -712,3 +712,83 @@ textarea:focus-visible {
         transform: none;
     }
 }
+
+/* ========================================
+   Bonus 1. 프로젝트 언어별 필터
+======================================== */
+
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.project-filters:empty {
+    display: none;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    border: 1px solid var(--primary);
+    border-radius: 20px;
+    background: var(--surface);
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: var(--surface);
+}
+
+.filter-btn:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   Bonus 2. Hero 타이핑 효과
+======================================== */
+
+#typing-text {
+    min-height: 1.5em;
+}
+
+#typing-text.typing::after {
+    content: "|";
+    margin-left: 4px;
+    color: var(--primary);
+    animation: typing-blink 0.8s infinite;
+}
+
+@keyframes typing-blink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #typing-text.typing::after {
+        animation: none;
+    }
+}
+
+/* ========================================
+   Bonus 4. 실제 이메일 전송
+======================================== */
+
+#contact-form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
